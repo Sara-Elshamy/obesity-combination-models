@@ -1,0 +1,5 @@
+arm,bimagrumab_alone_pct,semaglutide_alone_pct,observed_pct,observed_se_pct,additive,multiplicative,highest single agent,shared ceiling (leave-one-out Emax)
+10 mg/kg Bimagrumab + 1.0 mg Semaglutide,2.68,6.2,8.73,1.74,8.88,8.71,6.2,7.83
+10 mg/kg Bimagrumab + 2.4 mg Semaglutide,2.68,10.61,10.13,1.77,13.29,13.01,10.61,11.99
+30 mg/kg Bimagrumab + 1.0 mg Semaglutide,5.46,6.2,9.79,1.74,11.66,11.32,6.2,9.71
+30 mg/kg Bimagrumab + 2.4 mg Semaglutide,5.46,10.61,13.43,1.74,16.07,15.49,10.61,12.5

@@ -1,0 +1,228 @@
+{
+ "factorial_arms": [
+  {
+   "arm": "Placebo/30 mg/kg Bimagrumab",
+   "bimagrumab_mg_kg": 0,
+   "semaglutide_mg": 0,
+   "n": 35,
+   "baseline_kg": 109.55,
+   "change_kg": -3.31,
+   "change_pct": -3.02,
+   "se_pct": 1.27,
+   "effect_vs_placebo_pct": 0.0,
+   "se_vs_placebo_pct": 1.8
+  },
+  {
+   "arm": "10/30 mg/kg Bimagrumab",
+   "bimagrumab_mg_kg": 10,
+   "semaglutide_mg": 0,
+   "n": 31,
+   "baseline_kg": 105.12,
+   "change_kg": -5.99,
+   "change_pct": -5.7,
+   "se_pct": 1.35,
+   "effect_vs_placebo_pct": -2.68,
+   "se_vs_placebo_pct": 1.85
+  },
+  {
+   "arm": "30 mg/kg Bimagrumab",
+   "bimagrumab_mg_kg": 30,
+   "semaglutide_mg": 0,
+   "n": 37,
+   "baseline_kg": 109.05,
+   "change_kg": -9.25,
+   "change_pct": -8.48,
+   "se_pct": 1.22,
+   "effect_vs_placebo_pct": -5.46,
+   "se_vs_placebo_pct": 1.76
+  },
+  {
+   "arm": "Placebo + 1.0 mg Semaglutide",
+   "bimagrumab_mg_kg": 0,
+   "semaglutide_mg": 1.0,
+   "n": 45,
+   "baseline_kg": 105.81,
+   "change_kg": -9.76,
+   "change_pct": -9.22,
+   "se_pct": 1.18,
+   "effect_vs_placebo_pct": -6.2,
+   "se_vs_placebo_pct": 1.73
+  },
+  {
+   "arm": "Placebo + 2.4 mg Semaglutide",
+   "bimagrumab_mg_kg": 0,
+   "semaglutide_mg": 2.4,
+   "n": 51,
+   "baseline_kg": 104.5,
+   "change_kg": -14.24,
+   "change_pct": -13.63,
+   "se_pct": 1.12,
+   "effect_vs_placebo_pct": -10.61,
+   "se_vs_placebo_pct": 1.69
+  },
+  {
+   "arm": "10 mg/kg Bimagrumab + 1.0 mg Semaglutide",
+   "bimagrumab_mg_kg": 10,
+   "semaglutide_mg": 1.0,
+   "n": 41,
+   "baseline_kg": 108.36,
+   "change_kg": -12.73,
+   "change_pct": -11.75,
+   "se_pct": 1.19,
+   "effect_vs_placebo_pct": -8.73,
+   "se_vs_placebo_pct": 1.74
+  },
+  {
+   "arm": "10 mg/kg Bimagrumab + 2.4 mg Semaglutide",
+   "bimagrumab_mg_kg": 10,
+   "semaglutide_mg": 2.4,
+   "n": 40,
+   "baseline_kg": 108.78,
+   "change_kg": -14.31,
+   "change_pct": -13.15,
+   "se_pct": 1.23,
+   "effect_vs_placebo_pct": -10.13,
+   "se_vs_placebo_pct": 1.77
+  },
+  {
+   "arm": "30 mg/kg Bimagrumab + 1.0 mg Semaglutide",
+   "bimagrumab_mg_kg": 30,
+   "semaglutide_mg": 1.0,
+   "n": 43,
+   "baseline_kg": 108.19,
+   "change_kg": -13.86,
+   "change_pct": -12.81,
+   "se_pct": 1.19,
+   "effect_vs_placebo_pct": -9.79,
+   "se_vs_placebo_pct": 1.74
+  },
+  {
+   "arm": "30 mg/kg Bimagrumab + 2.4 mg Semaglutide",
+   "bimagrumab_mg_kg": 30,
+   "semaglutide_mg": 2.4,
+   "n": 43,
+   "baseline_kg": 108.12,
+   "change_kg": -17.79,
+   "change_pct": -16.45,
+   "se_pct": 1.19,
+   "effect_vs_placebo_pct": -13.43,
+   "se_vs_placebo_pct": 1.74
+  }
+ ],
+ "combination_table": [
+  {
+   "arm": "10 mg/kg Bimagrumab + 1.0 mg Semaglutide",
+   "bimagrumab_alone_pct": 2.68,
+   "semaglutide_alone_pct": 6.2,
+   "observed_pct": 8.73,
+   "observed_se_pct": 1.74,
+   "additive": 8.88,
+   "multiplicative": 8.71,
+   "highest single agent": 6.2,
+   "shared ceiling (leave-one-out Emax)": 7.83
+  },
+  {
+   "arm": "10 mg/kg Bimagrumab + 2.4 mg Semaglutide",
+   "bimagrumab_alone_pct": 2.68,
+   "semaglutide_alone_pct": 10.61,
+   "observed_pct": 10.13,
+   "observed_se_pct": 1.77,
+   "additive": 13.29,
+   "multiplicative": 13.01,
+   "highest single agent": 10.61,
+   "shared ceiling (leave-one-out Emax)": 11.99
+  },
+  {
+   "arm": "30 mg/kg Bimagrumab + 1.0 mg Semaglutide",
+   "bimagrumab_alone_pct": 5.46,
+   "semaglutide_alone_pct": 6.2,
+   "observed_pct": 9.79,
+   "observed_se_pct": 1.74,
+   "additive": 11.66,
+   "multiplicative": 11.32,
+   "highest single agent": 6.2,
+   "shared ceiling (leave-one-out Emax)": 9.71
+  },
+  {
+   "arm": "30 mg/kg Bimagrumab + 2.4 mg Semaglutide",
+   "bimagrumab_alone_pct": 5.46,
+   "semaglutide_alone_pct": 10.61,
+   "observed_pct": 13.43,
+   "observed_se_pct": 1.74,
+   "additive": 16.07,
+   "multiplicative": 15.49,
+   "highest single agent": 10.61,
+   "shared ceiling (leave-one-out Emax)": 12.5
+  }
+ ],
+ "model_scores": {
+  "additive": {
+   "mean_error_pct_points": 1.96,
+   "rmse_pct_points": 2.26,
+   "chi2": 6.65
+  },
+  "multiplicative": {
+   "mean_error_pct_points": 1.61,
+   "rmse_pct_points": 1.93,
+   "chi2": 4.82
+  },
+  "highest single agent": {
+   "mean_error_pct_points": -2.11,
+   "rmse_pct_points": 2.62,
+   "chi2": 9.07
+  },
+  "shared ceiling (leave-one-out Emax)": {
+   "mean_error_pct_points": -0.01,
+   "rmse_pct_points": 1.13,
+   "chi2": 1.65
+  }
+ },
+ "shared_ceiling_Emax_pct_all_combos": 29.18,
+ "dose_response": {
+  "semaglutide_daily_52wk (NCT02453711)": {
+   "doses": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4
+   ],
+   "effect_vs_placebo_pct": [
+    3.7,
+    6.33,
+    9.31,
+    8.88,
+    11.55
+   ],
+   "Emax_pct": 14.72,
+   "ED50": 0.138,
+   "placebo_pct": -2.29
+  },
+  "cagrilintide_weekly_26wk (NCT03856047)": {
+   "doses": [
+    0.3,
+    0.6,
+    1.2,
+    2.4,
+    4.5
+   ],
+   "effect_vs_placebo_pct": [
+    3.1,
+    3.9,
+    5.5,
+    6.5,
+    7.8
+   ],
+   "Emax_pct": 8.63,
+   "ED50": 0.658,
+   "placebo_pct": -3.0
+  }
+ },
+ "cagrisema_cross_trial": {
+  "observed_combo_pct": -14.7,
+  "observed_sema_alone_pct": -5.0,
+  "observed_added_by_cagrilintide_pct": -9.7,
+  "cagrilintide_2.4_alone_vs_placebo_from_obesity_trial_pct": -6.5,
+  "note": "Different populations (T2D vs obesity), durations (32 vs 26 weeks) and no placebo arm in NCT04982575, so this is a rough cross-trial check, not a test."
+ }
+}
